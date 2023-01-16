@@ -1,0 +1,16 @@
+## 🏠 [Home](https://github.com/KUSITMS-4GATE/Groad-Server/wiki)
+
+## 📝 Projects
+* [기획서](https://github.com/KUSITMS-4GATE/Groad-Server/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C)
+* [디자인](https://github.com/KUSITMS-4GATE/Groad-Server/wiki/%EB%94%94%EC%9E%90%EC%9D%B8)
+* [ERD](https://github.com/KUSITMS-4GATE/Groad-Server/wiki/ERD)
+* [API 명세](https://github.com/KUSITMS-4GATE/Groad-Server/wiki/API-%EB%AA%85%EC%84%B8)
+* [백로그](https://github.com/KUSITMS-4GATE/Groad-Server/wiki/%EB%B0%B1%EB%A1%9C%EA%B7%B8)
+* [기술 스택](https://github.com/KUSITMS-4GATE/Groad-Server/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
+
+## 🧮 Dev Strategies
+* [Rules](https://github.com/KUSITMS-4GATE/Groad-Server/wiki/Rules)
+* [Branch 전략](https://github.com/KUSITMS-4GATE/Groad-Server/wiki/Branch-%EC%A0%84%EB%9E%B5)
+* [컨벤션](https://github.com/KUSITMS-4GATE/Groad-Server/wiki/%EB%B0%B1%EB%A1%9C%EA%B7%B8)
+
+## 🔢 Trouble Shooting & References
