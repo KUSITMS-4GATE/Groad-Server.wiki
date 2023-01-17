@@ -1,4 +1,4 @@
-# Branch 전략
+## Branch 구분
 
 ### main
 
