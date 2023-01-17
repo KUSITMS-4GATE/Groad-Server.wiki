@@ -1,1 +1,23 @@
 # Rules
+
+## Work
+- Minimum Core Time: 1h/day, 5h/week
+- MVP Deadline: ~ 2.22 
+
+## Plan
+### January
+- [x] Groad BE Repo 생성  
+- [ ] Project Backlog + Board 설정  
+- [ ] Issue Label 생성 + Issue 작성 가이드라인 수립  
+- [ ] 컨벤션 가이드라인 수립  
+- [ ] 기획서, 디자인 등 문서들 Wiki 정리
+- [ ] ERD 설계
+- [ ] API 명세 
+- [ ] 개발 환경 설정 + CI/CD Pipeline 구축 완료   
+
+### February
+- [ ] 메인 페이지 API 개발
+- [ ] 마이 페이지 API 개발
+- [ ] 후기 게시판 API 개발
+- [ ] 신고 관련 API 개발
+- [ ] 이벤트 관련 API 개발
