@@ -1,5 +1,3 @@
-# Rules
-
 ## Work
 - Minimum Core Time: 1h/day, 5h/week
 - MVP Deadline: ~ 2.22 
