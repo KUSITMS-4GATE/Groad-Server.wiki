@@ -5,7 +5,8 @@
 ## Plan
 ### January
 - [x] Groad BE Repo 생성  
-- [ ] Project Backlog + Board 설정  
+- [ ] Project Backlog + Board View 설정
+- [ ] Backlog 작성
 - [ ] Issue Label 생성 + Issue 작성 가이드라인 수립  
 - [ ] 컨벤션 가이드라인 수립  
 - [ ] 기획서, 디자인 등 문서들 Wiki 정리
