@@ -11,6 +11,6 @@
 ## 🧮 Dev Strategies
 * [Rules](https://github.com/KUSITMS-4GATE/Groad-Server/wiki/Rules)
 * [Branch 전략](https://github.com/KUSITMS-4GATE/Groad-Server/wiki/Branch-%EC%A0%84%EB%9E%B5)
-* [컨벤션](https://github.com/KUSITMS-4GATE/Groad-Server/wiki/%EB%B0%B1%EB%A1%9C%EA%B7%B8)
+* [컨벤션](https://github.com/KUSITMS-4GATE/Groad-Server/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 ## 🔢 Trouble Shooting & References
