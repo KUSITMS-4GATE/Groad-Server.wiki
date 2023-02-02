@@ -17,4 +17,4 @@
 
 
 ## 🧷 Srcum
-* [2023. 02. 02](https://github.com/KUSITMS-4GATE/Groad-Server/wiki/Scrum1)
+* [2023. 02. 02](https://github.com/KUSITMS-4GATE/Groad-Server/wiki/%5B0202%5D-Scrum)
