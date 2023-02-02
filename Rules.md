@@ -5,13 +5,13 @@
 ## Plan
 ### January
 - [x] Groad BE Repo 생성  
-- [ ] Project Backlog + Board View 설정
+- [x] Project Backlog + Board View 설정
 - [ ] Backlog 작성
-- [ ] Issue Label 생성 + Issue 작성 가이드라인 수립  
-- [ ] 컨벤션 가이드라인 수립  
-- [ ] 기획서, 디자인 등 문서들 Wiki 정리
-- [ ] ERD 설계
-- [ ] API 명세 
+- [x] Issue Label 생성 + Issue 작성 가이드라인 수립  
+- [X] 컨벤션 가이드라인 수립  
+- [X] 기획서, 디자인 등 문서들 Wiki 정리
+- [x] ERD 설계
+- [x] API 명세 
 - [ ] 개발 환경 설정 + CI/CD Pipeline 구축 완료   
 
 ### February
