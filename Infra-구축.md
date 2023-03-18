@@ -64,7 +64,6 @@ free 명령어를 통해 할당된 메모리를 확인할 수 있다.
 https://kth990303.tistory.com/361
 
 ## EC2 ↔️ RDS 연결
-https://codesyun.tistory.com/303
 ### 진행이유
 RDS의 Public Access를 불가능하게 설정했으므로, EC2와 RDS간 Access가 가능하도록 보안 그룹이 설정이 필요
 
