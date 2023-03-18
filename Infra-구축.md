@@ -65,3 +65,19 @@ https://kth990303.tistory.com/361
 
 ## EC2 ↔️ RDS 연결
 https://codesyun.tistory.com/303
+### 진행이유
+RDS의 Public Access를 불가능하게 설정했으므로, EC2와 RDS간 Access가 가능하도록 보안 그룹이 설정이 필요
+
+### 연결 과정
+1. EC2 보안 그룹 생성  
+    - 유형: MYSQL/Aurora
+    - 소스: 현재 사용하고 있는 인스턴스의 보안그룹 선택
+2. RDS 수정
+    - RDS의 보안그룹을 생성한 보안그룹으로 설정
+    - 즉시 적용
+
+### 결과
+
+
+### 레퍼런스
+- [EC2와 RDS 연결](https://codesyun.tistory.com/303)
