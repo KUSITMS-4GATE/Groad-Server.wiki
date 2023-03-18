@@ -14,6 +14,7 @@
 * [컨벤션](https://github.com/KUSITMS-4GATE/Groad-Server/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 ## 🔢 Trouble Shooting & References
+* [Infra 구축](https://github.com/KUSITMS-4GATE/Groad-Server/wiki/Infra-%EA%B5%AC%EC%B6%95)
 
 
 ## 🧷 Srcum
