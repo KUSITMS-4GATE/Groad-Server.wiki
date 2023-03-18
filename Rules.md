@@ -1,6 +1,7 @@
 ## Work
 - Minimum Core Time: 1h/day, 5h/week
-- MVP Deadline: ~ 2.22 
+- MVP Deadline: ~ Ing
+- Code Review: PR시 "확인했습니다" 사용 X, 자세한 코멘트로 소통하기, NIT 남발 환영!
 
 ## Plan
 ### January
