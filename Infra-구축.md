@@ -9,3 +9,6 @@
 ## EC2 Swap을 이용한 용량 증가
 https://kth990303.tistory.com/361
 
+
+## EC2 ↔️ RDS 연결
+https://codesyun.tistory.com/303
