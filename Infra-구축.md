@@ -80,3 +80,16 @@ RDS의 Public Access를 불가능하게 설정했으므로, EC2와 RDS간 Access
 
 ### 레퍼런스
 - [EC2와 RDS 연결](https://codesyun.tistory.com/303)
+
+## CI with Github Actions
+### Q&A
+#### Workflow의 발생 시점을 push와 PR중 어떠한 시점으로 할 것인가?
+: main, dev Branch에서 PR이 발생하는 시점에 진행할 것이다. CI는 Continuous Integration으로 지속적인 통합과정으로 통합 전 충돌하는 문제를 확인해야 하므로 PR시점에서 진행하는 것으로 결정했다. 
+
+#### Q. CI에서 build를 진행할 것인가?
+고민한 방법은 크게 3가지이다.
+(1) CI에서, build -x test / test로 나누어 진행
+(2) CI에서, build 진행
+(3) CI에서, test 진행
+
+(1)의 방법을 사용한 경우를 발견해서 해당 방법을 사용할지 고민해보았으나, (2)번 방법과 다른 이유가 특별히 존재하지 않는다고 판단하여 제외시켰으며, build과정은 CD에서 진행될 수 있도록 하기에, (3)번 방법을 최종적으로 선택하였다.
