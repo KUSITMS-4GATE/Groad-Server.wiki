@@ -93,3 +93,7 @@ RDS의 Public Access를 불가능하게 설정했으므로, EC2와 RDS간 Access
 (3) CI에서, test 진행
 
 (1)의 방법을 사용한 경우를 발견해서 해당 방법을 사용할지 고민해보았으나, (2)번 방법과 다른 이유가 특별히 존재하지 않는다고 판단하여 제외시켰으며, build과정은 CD에서 진행될 수 있도록 하기에, (3)번 방법을 최종적으로 선택하였다.
+
+### 레퍼런스
+- [Secret 파일 1](https://veluxer62.github.io/tutorials/tutorial-of-continuous-integration-with-git-actions/#secret-%ED%8C%8C%EC%9D%BC-%EB%B3%B5%EC%82%AC)
+- [Secret 파일 2](https://veluxer62.github.io/tutorials/tutorial-of-continuous-deployment-with-git-actions/#secret-%ED%8C%8C%EC%9D%BC-%EB%B3%B5%EC%82%AC)
