@@ -1,3 +1,5 @@
+[출처 블로그](https://velog.io/@goseungwon/EC2-%EB%A9%94%EB%AA%A8%EB%A6%AC-%EB%B6%80%EC%A1%B1-%ED%95%B4%EA%B2%B0swap-file)
+
 ## 서론
 EC2 프리티어를 사용중 CD/CD를 위해 deploy-agent와 docker를 사용하는데 메모리가 부족한 현상이 일어났다.
 
