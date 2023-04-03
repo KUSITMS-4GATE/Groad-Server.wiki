@@ -15,7 +15,7 @@
 
 ## 🔢 Trouble Shooting & References
 * [Infra 구축](https://github.com/KUSITMS-4GATE/Groad-Server/wiki/Infra-%EA%B5%AC%EC%B6%95)
-
+* [EC2 메모리 부족](https://github.com/KUSITMS-4GATE/Groad-Server/wiki/EC2-%EB%A9%94%EB%AA%A8%EB%A6%AC-%EB%B6%80%EC%A1%B1-%ED%95%B4%EA%B2%B0)
 
 ## 🧷 Srcum
 * [2023. 02. 02](https://github.com/KUSITMS-4GATE/Groad-Server/wiki/%5B0202%5D-Scrum)
