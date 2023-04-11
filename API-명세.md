@@ -30,11 +30,13 @@
 |/resume/view|GET|조회수 순으로 모든 이력서를 정렬한다.|
 
 ## Review Page
-|URI|Method|Action|
-|:---:|:---:|:---:|
-|/review/write|POST|작성한 후기를 DB에 등록한다.|
-|/review/update|PATCH|수정한 후기를 DB에 등록한다.|
-|/review/delete/{review_id}|DELETE|작성된 후기를 DB에서 삭제한다.|
-|/review|GET|모든 후기를 가져온다.|
-|/review/{review_id}|GET|특정 후기를 가져온다.|
-|/review/{filter}|GET|필터에 맞는 후기들을 가져온다.|
+### /review/register
+- Method: POST  
+- Description: 작성한 후기 DB 등록  
+- URI: /review/register  
+- Example:  
+- Input Example (이미지 첨부) 
+- Output Example (이미지 첨부)  
+Post Success  
+- Error: 500    
+- 개발 진행도: In Progress
